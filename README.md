@@ -74,3 +74,7 @@ The variables are almost perfectly uniform and independent, which suggests the d
 ## Tools
 
 Python, NumPy, pandas, Matplotlib, Seaborn, SciPy and Jupyter.
+
+## Author 
+
+Kanishk Sharma  https://github.com/kanishksharma-gif https://www.linkedin.com/in/kanishk-sharma-7a1a98394/
